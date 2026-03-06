@@ -3,7 +3,7 @@ t=turtle.Turtle()
 t.pensize(3)
 t.color("green")
 t.begin_fill()
-t.fillcolor("yellow")
+t.fillcolor("gold")
 width=200
 height=100
 for _ in range(2):
